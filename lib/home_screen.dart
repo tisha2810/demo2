@@ -20,7 +20,7 @@ class _HomeScreenState extends State<HomeScreen> {
   ];
 
   final List<Map<String, dynamic>> services = [
-    {"title": "Just Wash It", "icon": Icons.local_laundry_service},
+    {"title": "Just", "icon": Icons.local_laundry_service},
     {"title": "Wash & Iron", "icon": Icons.iron},
     {"title": "Dry Clean", "icon": Icons.cleaning_services},
     {"title": "Carpet", "icon": Icons.chair},
